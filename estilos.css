@@ -1,0 +1,409 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #22231f;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #344d3e;
+    line-height: 1.6;
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 100vh;
+    margin: 30px auto;
+    background: #f5f1df;
+    padding: 35px;
+}
+
+
+/* BOTÓN DE TRES BARRAS */
+
+.barra-superior {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.boton-menu {
+    width: 40px;
+    height: 35px;
+    border: none;
+    background: #174c3b;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.boton-menu span {
+    width: 20px;
+    height: 2px;
+    background: white;
+    transition: 0.3s;
+}
+
+
+/* MENÚ DESPLEGABLE */
+
+.menu-desplegable {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 42px;
+    width: 145px;
+    background: #174c3b;
+    border: 1px solid #496b54;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.menu-desplegable.mostrar {
+    display: block;
+}
+
+.menu-desplegable button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    background: transparent;
+    color: white;
+    text-align: left;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.menu-desplegable button:hover {
+    background: #648451;
+}
+
+
+/* MENÚ PRINCIPAL */
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    background: #174c3b;
+    margin-bottom: 35px;
+}
+
+.menu button {
+    flex: 1;
+    border: none;
+    border-right: 1px solid rgba(255,255,255,0.2);
+    background: transparent;
+    color: white;
+    padding: 14px 5px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.menu button:hover {
+    background: #416c50;
+}
+
+.menu button.activo {
+    background: #648451;
+}
+
+
+/* SECCIONES GENERALES */
+
+.seccion {
+    display: none;
+    padding: 15px 5px 65px;
+    min-height: 570px;
+}
+
+.seccion.activa {
+    display: block;
+    animation: aparecer 0.35s ease;
+}
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* TÍTULOS */
+
+.etiqueta {
+    display: block;
+    font-size: 10px;
+    color: #849176;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+h1, h2 {
+    color: #315c43;
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 5px;
+}
+
+h3 {
+    color: #315c43;
+    font-size: 15px;
+    margin-bottom: 7px;
+    margin-top: 15px;
+}
+
+.subtitulo {
+    color: #77796b;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 13px;
+}
+
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-principal {
+    display: block;
+    width: 300px;
+    height: 280px;
+    object-fit: cover;
+    margin: 20px auto;
+}
+
+
+/* COLUMNAS */
+
+.contenido {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/* TARJETAS */
+
+.tarjeta {
+    padding: 15px;
+    border: 1px solid #e4ddc9;
+    background: #f8f5e9;
+}
+
+.tarjeta.verde {
+    background: #dce7d6;
+    border: 1px solid #cbd8c4;
+}
+
+
+/* FOTOGRAFÍAS */
+
+figure {
+    padding: 5px;
+    border: 1px solid #ded7c4;
+    background: #f8f5e9;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+figcaption {
+    color: #77796b;
+    font-size: 10px;
+    padding: 8px 3px;
+}
+
+
+/* INFORMACIÓN */
+
+.informacion {
+    background: #dce7d6;
+    border: 1px solid #c8d6c1;
+    padding: 15px;
+}
+
+.informacion h3 {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.informacion h3:first-child {
+    margin-top: 0;
+}
+
+.informacion p {
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: #424e40;
+}
+
+
+/* PÁGINA DE FUENTES */
+
+.vista-fuentes {
+    display: none;
+    min-height: 650px;
+    padding: 15px 5px 65px;
+    animation: aparecer 0.35s ease;
+}
+
+.vista-fuentes.activa {
+    display: block;
+}
+
+.vista-fuentes h2 {
+    margin-bottom: 15px;
+}
+
+.lista-fuentes {
+    margin-top: 10px;
+}
+
+.lista-fuentes p {
+    font-size: 12px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    color: #343d32;
+}
+
+.lista-fuentes a {
+    color: #758568;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    font-size: 11px;
+}
+
+.lista-fuentes a:hover {
+    text-decoration: underline;
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #77796b;
+    font-size: 11px;
+    border-top: 1px solid #e9e1cb;
+}
+
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 650px) {
+
+    .pagina {
+        margin: 0;
+        padding: 15px;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2px;
+        margin-bottom: 25px;
+    }
+
+    .menu button {
+        font-size: 10px;
+        padding: 13px 3px;
+    }
+
+    h1, h2 {
+        font-size: 21px;
+    }
+
+    .contenido {
+        grid-template-columns: 1fr 1.3fr;
+        gap: 10px;
+    }
+
+    .columnas {
+        grid-template-columns: 1fr;
+    }
+
+    figure img {
+        height: 180px;
+    }
+
+    .informacion {
+        padding: 10px;
+    }
+
+    .informacion h3 {
+        font-size: 12px;
+    }
+
+    .informacion p {
+        font-size: 11px;
+    }
+
+    .seccion {
+        min-height: 0;
+        padding-bottom: 40px;
+    }
+
+    .vista-fuentes {
+        min-height: 0;
+        padding-bottom: 40px;
+    }
+
+}
+
+
+/* CELULARES MUY ESTRECHOS */
+
+@media (max-width: 380px) {
+
+    .contenido {
+        grid-template-columns: 1fr;
+    }
+
+    figure img {
+        height: 230px;
+    }
+
+}

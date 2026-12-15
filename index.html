@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cultura Zoque en Berriozábal</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="pagina">
+
+    <!-- BOTÓN DE MENÚ DESPLEGABLE -->
+
+    <div class="barra-superior">
+
+        <button class="boton-menu"
+                id="botonMenu"
+                aria-label="Abrir menú"
+                aria-expanded="false">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <div class="menu-desplegable" id="menuDesplegable">
+
+            <button id="opcionGeneral">General</button>
+
+            <button id="opcionFuentes">Fuentes</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MENÚ PRINCIPAL -->
+
+    <div id="vistaGeneral">
+
+        <nav class="menu">
+
+            <button class="activo" data-seccion="inicio">INICIO</button>
+            <button data-seccion="lengua">LENGUA</button>
+            <button data-seccion="vestimenta">VESTIMENTA</button>
+            <button data-seccion="saberes">SABERES</button>
+            <button data-seccion="cultura">CULTURA</button>
+            <button data-seccion="conservacion">CONSERVACIÓN</button>
+
+        </nav>
+
+
+        <!-- INICIO -->
+
+        <section id="inicio" class="seccion activa">
+
+            <span class="etiqueta">PATRIMONIO CULTURAL</span>
+
+            <h1>Zoque en Berriozábal</h1>
+
+            <p class="subtitulo">
+                Memoria, lengua y tradiciones que forman parte
+                de nuestra identidad cultural.
+            </p>
+
+            <img src="imagenes/inicio.jpg"
+                 class="imagen-principal"
+                 alt="Paisaje de Berriozábal">
+
+            <div class="columnas">
+
+                <div class="tarjeta">
+
+                    <h3>¿Quiénes son?</h3>
+
+                    <p>
+                        El pueblo zoque representa una parte importante
+                        de la diversidad cultural de Chiapas. Su historia,
+                        lengua y tradiciones forman parte de la identidad
+                        de numerosas comunidades.
+                    </p>
+
+                </div>
+
+                <div class="tarjeta verde">
+
+                    <h3>Explora esta página</h3>
+
+                    <p>
+                        Conoce la lengua, vestimenta, saberes tradicionales
+                        y costumbres que forman parte del patrimonio cultural
+                        zoque.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LENGUA -->
+
+        <section id="lengua" class="seccion">
+
+            <span class="etiqueta">IDENTIDAD CULTURAL</span>
+
+            <h2>La lengua zoque</h2>
+
+            <p class="subtitulo">
+                Una forma de nombrar el mundo y transmitir conocimientos
+                entre generaciones.
+            </p>
+
+            <div class="contenido">
+
+                <figure>
+
+                    <img src="imagenes/lengua.jpg"
+                         alt="Personas compartiendo conocimientos">
+
+                    <figcaption>
+                        La transmisión de la lengua permite conservar
+                        conocimientos y tradiciones culturales.
+                    </figcaption>
+
+                </figure>
+
+                <div class="informacion">
+
+                    <h3>Una lengua originaria</h3>
+
+                    <p>
+                        La lengua zoque constituye una parte importante
+                        de la identidad cultural de sus hablantes.
+                        A través de ella se transmiten historias,
+                        conocimientos y formas de comprender el mundo.
+                    </p>
+
+                    <h3>¿Y en Berriozábal?</h3>
+
+                    <p>
+                        La presencia de la cultura zoque forma parte
+                        de la historia regional. Su conocimiento y
+                        difusión ayudan a reconocer la diversidad
+                        cultural de la comunidad.
+                    </p>
+
+                    <h3>¿Por qué es importante?</h3>
+
+                    <p>
+                        Una lengua representa mucho más que palabras:
+                        también conserva memoria, identidad y conocimientos
+                        transmitidos entre generaciones.
+                    </p>
+
+                    <h3>Una idea para el futuro</h3>
+
+                    <p>
+                        Apoyar su aprendizaje y difusión contribuye
+                        a mantener vivo este patrimonio cultural.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VESTIMENTA -->
+
+        <section id="vestimenta" class="seccion">
+
+            <span class="etiqueta">IDENTIDAD TRADICIONAL</span>
+
+            <h2>Vestimenta tradicional</h2>
+
+            <p class="subtitulo">
+                La ropa también comunica pertenencia, memoria
+                y continuidad cultural.
+            </p>
+
+            <div class="contenido">
+
+                <figure>
+
+                    <img src="imagenes/vestimenta.jpg"
+                         alt="Vestimenta tradicional">
+
+                    <figcaption>
+                        Representación de vestimenta tradicional
+                        de comunidades zoques.
+                    </figcaption>
+
+                </figure>
+
+                <div class="informacion">
+
+                    <h3>En Berriozábal</h3>
+
+                    <p>
+                        La vestimenta tradicional puede reflejar
+                        conocimientos artesanales, identidad y
+                        expresiones culturales de las comunidades.
+                    </p>
+
+                    <h3>Una tradición que se adapta</h3>
+
+                    <p>
+                        La vestimenta puede cambiar con el paso
+                        del tiempo, pero sigue siendo una expresión
+                        de identidad y memoria cultural.
+                    </p>
+
+                    <h3>Una expresión viva</h3>
+
+                    <p>
+                        Los textiles, colores y elementos artesanales
+                        pueden representar historias y conocimientos
+                        transmitidos entre generaciones.
+                    </p>
+
+                    <h3>Galería sugerida</h3>
+
+                    <p>
+                        Puedes incorporar fotografías de textiles,
+                        bordados y otras expresiones artesanales.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SABERES -->
+
+        <section id="saberes" class="seccion">
+
+            <span class="etiqueta">CONOCIMIENTOS TRADICIONALES</span>
+
+            <h2>Curanderismo, rituales y creencias</h2>
+
+            <p class="subtitulo">
+                Saberes transmitidos en las comunidades:
+                salud, naturaleza y vida comunitaria.
+            </p>
+
+            <div class="contenido">
+
+                <figure>
+
+                    <img src="imagenes/saberes.jpg"
+                         alt="Conocimientos tradicionales">
+
+                    <figcaption>
+                        Representación de prácticas y conocimientos
+                        tradicionales de la comunidad.
+                    </figcaption>
+
+                </figure>
+
+                <div class="informacion">
+
+                    <h3>Medicina tradicional</h3>
+
+                    <p>
+                        Los conocimientos sobre plantas y remedios
+                        tradicionales forman parte de diversas
+                        expresiones culturales comunitarias.
+                    </p>
+
+                    <h3>Rituales y cosmovisión</h3>
+
+                    <p>
+                        Las creencias y prácticas culturales pueden
+                        expresar la relación entre las personas,
+                        la naturaleza y la comunidad.
+                    </p>
+
+                    <h3>¿Y la importancia?</h3>
+
+                    <p>
+                        Estos conocimientos representan una parte
+                        de la memoria colectiva y permiten comprender
+                        distintas formas de interpretar el entorno.
+                    </p>
+
+                    <h3>Nota de respeto</h3>
+
+                    <p>
+                        Es importante valorar estos conocimientos
+                        y reconocer a las personas que los conservan
+                        y transmiten.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CULTURA -->
+
+        <section id="cultura" class="seccion">
+
+            <span class="etiqueta">PATRIMONIO CULTURAL</span>
+
+            <h2>Una cultura que enfrenta cambios</h2>
+
+            <p class="subtitulo">
+                Cuando una lengua deja de transmitirse,
+                también pueden debilitarse historias y conocimientos.
+            </p>
+
+            <div class="contenido">
+
+                <figure>
+
+                    <img src="imagenes/cultura.jpg"
+                         alt="Transmisión de conocimientos">
+
+                    <figcaption>
+                        La transmisión de conocimientos ayuda
+                        a mantener vivas las tradiciones.
+                    </figcaption>
+
+                </figure>
+
+                <div class="informacion">
+
+                    <h3>La pérdida de la lengua</h3>
+
+                    <p>
+                        La transmisión de una lengua entre generaciones
+                        es importante para conservar la identidad
+                        y los conocimientos de una comunidad.
+                    </p>
+
+                    <h3>¿Qué puede cambiar?</h3>
+
+                    <p>
+                        Las transformaciones sociales y culturales
+                        pueden modificar las costumbres y las formas
+                        de comunicación.
+                    </p>
+
+                    <h3>Tradiciones que necesitan apoyo</h3>
+
+                    <p>
+                        Los conocimientos, las expresiones artesanales
+                        y las prácticas culturales necesitan espacios
+                        para continuar transmitiéndose.
+                    </p>
+
+                    <h3>Un mensaje clave</h3>
+
+                    <p>
+                        Reconocer y valorar la cultura permite
+                        fortalecer la identidad y el respeto
+                        por la diversidad.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONSERVACIÓN -->
+
+        <section id="conservacion" class="seccion">
+
+            <span class="etiqueta">PARTICIPACIÓN COMUNITARIA</span>
+
+            <h2>¿Cómo podemos conservarla?</h2>
+
+            <p class="subtitulo">
+                La preservación comienza con el respeto,
+                la participación y el aprendizaje.
+            </p>
+
+            <div class="contenido">
+
+                <figure>
+
+                    <img src="imagenes/conservacion.jpg"
+                         alt="Participación comunitaria">
+
+                    <figcaption>
+                        La participación comunitaria permite
+                        compartir conocimientos y experiencias.
+                    </figcaption>
+
+                </figure>
+
+                <div class="informacion">
+
+                    <h3>Escuchar a la comunidad</h3>
+
+                    <p>
+                        Reconocer las experiencias, historias
+                        y conocimientos de las personas que
+                        conservan las tradiciones.
+                    </p>
+
+                    <h3>Enseñar y documentar</h3>
+
+                    <p>
+                        Crear materiales educativos, grabaciones
+                        y registros que ayuden a conservar
+                        los conocimientos culturales.
+                    </p>
+
+                    <h3>Dar espacio a las tradiciones</h3>
+
+                    <p>
+                        Participar y apoyar actividades culturales
+                        que permitan compartir las expresiones
+                        de la comunidad.
+                    </p>
+
+                    <h3>Unir generaciones</h3>
+
+                    <p>
+                        Promover el intercambio de conocimientos
+                        entre jóvenes y adultos mayores.
+                    </p>
+
+                    <h3>Cierre</h3>
+
+                    <p>
+                        Conservar una cultura es reconocer
+                        su importancia y permitir que continúe
+                        formando parte de nuestra identidad.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- PÁGINA INDEPENDIENTE DE FUENTES -->
+
+    <section id="vistaFuentes" class="vista-fuentes">
+
+        <h2>Fuentes de consulta</h2>
+
+        <div class="lista-fuentes">
+
+            <p>
+                <strong>• INPI · Catálogo Nacional de Pueblos y Comunidades
+                Indígenas y Afromexicanas, "Pueblo Zoque".</strong>
+                <br>
+                <a href="https://catalogo.inpi.gob.mx/zoque/" target="_blank">
+                    https://catalogo.inpi.gob.mx/zoque/
+                </a>
+            </p>
+
+            <p>
+                <strong>• INPI · Atlas de los Pueblos Indígenas de México,
+                "Zoques de Chiapas – Etnografía".</strong>
+                <br>
+                <a href="https://atlas.inpi.gob.mx/zoques-de-chiapas-etnografia/"
+                   target="_blank">
+                    Atlas de los Pueblos Indígenas de México
+                </a>
+            </p>
+
+            <p>
+                <strong>• Secretaría de Cultura · Sistema de Información
+                Cultural, ficha "Zoque".</strong>
+                <br>
+                <a href="https://sic.cultura.gob.mx/" target="_blank">
+                    Sistema de Información Cultural
+                </a>
+            </p>
+
+            <p>
+                <strong>• Siete de Chiapas (24 enero 2025) ·
+                "Lavada de manteles, tradición zoque de Berriozábal".</strong>
+                <br>
+                <a href="https://www.sie7edechiapas.com/"
+                   target="_blank">
+                    Siete de Chiapas
+                </a>
+            </p>
+
+            <p>
+                <strong>• Noticias Voz e Imagen de Chiapas (23 enero 2024) ·
+                "Celebran el tradicional lavado de manteles en Berriozábal".</strong>
+                <br>
+                <a href="https://www.noticiasvoz.com/"
+                   target="_blank">
+                    Noticias Voz e Imagen de Chiapas
+                </a>
+            </p>
+
+            <p>
+                <strong>• Centro de Información y Documentación Alberto Beltrán ·
+                "Envidia, Brujería y Organización Ceremonial: Un Pueblo Zoque".</strong>
+                <br>
+                <a href="https://cid-albertobeltran.cultura.gob.mx/"
+                   target="_blank">
+                    Centro de Información y Documentación Alberto Beltrán
+                </a>
+            </p>
+
+            <p>
+                <strong>• Laureano Reyes Gómez · "Rituales de invocación
+                a deidades ancestrales zoques", Liminar (2011).</strong>
+                <br>
+                <a href="https://www.scielo.org.mx/"
+                   target="_blank">
+                    SciELO México
+                </a>
+            </p>
+
+            <p>
+                <strong>• UNICACH / CESMECA · José Luis Sulvarán López,
+                "Control social y poder sobrenatural en el contexto
+                sociocultural zoque de Tapalapa, Chiapas" (2013).</strong>
+                <br>
+                <a href="https://repositorio.cesmeca.mx/"
+                   target="_blank">
+                    Repositorio CESMECA
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        Patrimonio cultural zoque · Berriozábal, Chiapas
+
+    </footer>
+
+</div>
+
+<script src="funciones.js"></script>
+
+</body>
+</html>
